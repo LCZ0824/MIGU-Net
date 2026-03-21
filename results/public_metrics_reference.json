@@ -1,0 +1,32 @@
+{
+  "weight_sha256": "c60ad25b938bebc0cc50804bb96178649c3b9eba96f442d8ec4aa371830fd432",
+  "verification_timestamp": "2026-03-21T17:10:12+08:00",
+  "raw_mean_metrics": {
+    "ImSNR": 14.381058548653687,
+    "CosSim": 0.9641774330653863,
+    "PRD": 24.476794398221035,
+    "SSD": 18.588313031109184,
+    "MAD": 0.2750692377911237,
+    "SNR_in": -1.2383853170647436,
+    "SNR_out": 13.142673239191058
+  },
+  "paper_display_metrics": {
+    "n_test": 5012,
+    "ImSNR": "14.38 dB",
+    "CosSim": "0.9642",
+    "PRD": "24.48",
+    "SSD": "18.59",
+    "MAD": "0.2751"
+  },
+  "tolerance": {
+    "ImSNR_abs_max": 0.02,
+    "CosSim_abs_max": 0.0005
+  },
+  "verification_status": {
+    "paper_aligned": true,
+    "checked_metrics": [
+      "ImSNR",
+      "CosSim"
+    ]
+  }
+}
