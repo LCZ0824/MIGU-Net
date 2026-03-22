@@ -4,21 +4,6 @@ MIGU-Net is a single-pass ECG denoising model designed to improve signal restora
 
 This public release packages the core model, the public-benchmark training and evaluation scripts, and the released public checkpoint used for the paper-aligned benchmark verification.
 
-## What Is Included
-
-- The public MIGU-Net model implementation
-- Training and evaluation scripts for the public benchmark
-- A released public checkpoint: `weights/migu_net_public_weights.pt`
-- Minimal tests for import, release hygiene, and metric-alignment checks
-
-## What Is Not Included
-
-- Private clinical data
-- External clinical benchmark assets
-- Downstream diagnostic assets
-- Full paper and submission materials
-- Baseline model bundles
-
 ## Installation
 
 Python and CUDA package compatibility depends on your environment. Install PyTorch first for your platform, then install the remaining dependencies:
