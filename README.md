@@ -45,6 +45,15 @@ c60ad25b938bebc0cc50804bb96178649c3b9eba96f442d8ec4aa371830fd432
 
 ## Public Benchmark Evaluation
 
+If you want to train MIGU-Net on the public benchmark from scratch:
+
+```bash
+python scripts/train_public.py \
+  --data-path /path/to/ECG_Dataset.pt \
+  --weights results/checkpoints/train_public_l1_seed1234.pt \
+  --log-file results/logs/train_public_l1_seed1234.csv
+```
+
 To evaluate the released checkpoint on the public benchmark:
 
 ```bash
